@@ -21,4 +21,5 @@
 .byebug_history
 
 # Ignore .env file
-.env
+config.bat
+node_modules
